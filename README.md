@@ -8,6 +8,7 @@ My name is **Bimba László** (known as **bimlas** on the net) and I'm a Hungari
   * [GitHub](https://github.com/bimlas)
 * Graphics
   * [DeviantArt](https://bimbalaszlo.deviantart.com/gallery/)
+  * [Instagram](https://www.instagram.com/bimlas_hu/)
 * Music (or at least some kind of it)
   * [YouTube](https://www.youtube.com/playlist?list=PL8t8M1MbM7fuGMgfewL8a2_m-nuOgpg4u)
 
