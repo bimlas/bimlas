@@ -12,8 +12,6 @@ My name is **Bimba László** (known as **bimlas** on the net) and I'm a Hungari
 * Music (or at least some kind of it)
   * [YouTube](https://www.youtube.com/playlist?list=PL8t8M1MbM7fuGMgfewL8a2_m-nuOgpg4u)
 
-![bimlas's Github stats](https://github-readme-stats.vercel.app/api?username=bimlas&show_icons=true&include_all_commits=true&disable_animations=true&hide_title=true&hide_rank=true&hide_border=true&hide=contribs)
-
 **Others said about me**
 
 > "One of your values of your contribution to the community is you often come from a different angle. [...] From experience you are quick to find limitations in TiddlyWiki and quick to destroy these by developing a working solution." -- [TonyM](https://groups.google.com/d/msg/tiddlywiki/YSgcCL2EeNQ/FSNu4O2TEAAJ)
