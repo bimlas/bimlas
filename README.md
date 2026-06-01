@@ -9,7 +9,7 @@ My name is **Bimba László** (known as **bimlas** on the net) and I'm a Hungari
 * Graphics
   * [DeviantArt](https://bimbalaszlo.deviantart.com/gallery/)
   * [Instagram](https://www.instagram.com/bimlas_hu/)
-* Music (or at least some kind of it)
+* Music
   * [YouTube](https://www.youtube.com/playlist?list=PL8t8M1MbM7fuGMgfewL8a2_m-nuOgpg4u)
 
 **Others said about me**
@@ -28,7 +28,7 @@ My name is **Bimba László** (known as **bimlas** on the net) and I'm a Hungari
 * [Zsh](https://zsh.sourceforge.io/) (2015)
 * [FZF](https://github.com/junegunn/fzf#readme) (2015)
 * [Tmux](https://github.com/tmux/tmux) (2021)
-* [Vim](https://www.vim.org) (2011)
+* [Vim](https://www.vim.org) | [NeoVim](https://neovim.io) (2011)
 * [Git](https://git-scm.com) (2014)
 * [Docker](https://www.docker.com) (2021)
 * [Kubernetes](https://kubernetes.io/) (2022)
