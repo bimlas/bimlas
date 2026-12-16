@@ -1,6 +1,6 @@
 ### Welcome
 
-My name is **Bimba László** (known as **bimlas** online). I'm a self-taught Hungarian **developer who enjoys creating versatile things**.
+My name is **Bimba László** (known as **bimlas** online). I'm a self-taught Hungarian **DevOps engineer and backend developer who enjoys creating versatile things**.
 
 **Made by me**
 
